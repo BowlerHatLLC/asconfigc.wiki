@@ -6,9 +6,9 @@
 
 ### What is an `asconfig.json` file?
 
-In the [ActionScript and MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/), an [`asconfig.json`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json) file is used to store settings for a single project. It contains compiler options, AIR application settings, and more.
+In the [ActionScript and MXML extension for Visual Studio Code](https://as3mxml.com/), an [`asconfig.json`](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/asconfig.json) file is used to store settings for a single project. It contains compiler options, AIR application settings, and more.
 
-The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility may also read the same [`asconfig.json`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json) file to compile the project from the command line.
+The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility may also read the same [`asconfig.json`](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/asconfig.json) file to compile the project from the command line.
 
 ### When I install `asconfigc`, why do I get an older version instead of the newest version?
 
